@@ -1,0 +1,15 @@
+# Airflow
+airflow/logs/
+airflow/.env
+
+# Kubernetes
+.kube/
+*.kubeconfig
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# OS
+.DS_Store

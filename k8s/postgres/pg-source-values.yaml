@@ -1,0 +1,4 @@
+auth:
+  database: source_db
+  password: airflow
+  username: airflow
